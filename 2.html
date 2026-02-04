@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>ランキング2位</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="detail"></div>
+
+<script src="js/scrip.js"></script>
+<script>
+  const rank = 2; // ←ここだけ変更
+  const data = rankings.find(r => r.rank === rank);
+
+  document.getElementById("detail").innerHTML = `
+    <h1>${data.rank} 位：${data.title}</h1>
+    <img src="${data.image}">
+    <p>スコア：${data.score}</p>
+    <p>${data.description}</p>
+    <a href="index.html">← 戻る</a>
+  `;
+</script>
+
+</body>
+</html>
